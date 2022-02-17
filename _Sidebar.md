@@ -37,7 +37,7 @@
 * [PfSense Firewall](https://github.com/FIPost/FIPost/wiki/Firewall-PfSense)
 * [Hosting](https://github.com/FIPost/FIPost/wiki/Hosting)
 * [Use Domain on Linux](https://github.com/FIPost/FIPost/wiki/Use-domain-on-Linux)
-* [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
+* [Archiving Previous Deployments](https://github.com/FIPost/FIPost/wiki/Archiving-Deployments)
 
 ### How To
 * [Create a new .NET microservice](https://github.com/FIPost/FIPost/wiki/Creating-dotnet-microservice)
