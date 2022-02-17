@@ -1,10 +1,10 @@
 ![logo-full](https://github.com/FIPost/docs/blob/master/assets/logo-name.png)
 
 ### Fontys Internal Post
-* [Home](https://github.com/FIPost/docs/wiki/Home)
+* [Home](https://github.com/FIPost/FIPost/wiki/Home)
 * [Account & Organisations](https://github.com/FIPost/docs/wiki/accounts)
-* [Stakeholders](https://github.com/FIPost/docs/wiki/Stakeholders)
-* [Getting Started](https://github.com/FIPost/docs/wiki/Getting-Started)
+* [Stakeholders](https://github.com/FIPost/FIPost/wiki/Stakeholders)
+* [Getting Started](https://github.com/FIPost/FIPost/wiki/Getting-Started)
 
 ### Technical Documentation
 * [Software Architecture](https://github.com/FIPost/docs/wiki/Application-Architecture)
@@ -25,10 +25,9 @@
 * [Risk Analysis](https://github.com/FIPost/docs/wiki/Project-Risk-Analysis)
 * [Use Case](https://github.com/FIPost/docs/wiki/Use-Case)
 
-### CI / CD
-* [.NET](https://github.com/FIPost/docs/wiki/.NET)
-* [Node](https://github.com/FIPost/docs/wiki/Node)
-* [Azure Funtion](https://github.com/FIPost/docs/wiki/Azure-Function)
+### GitHub Actions CI/CD
+* [.NET](https://github.com/FIPost/FIPost/wiki/.NET)
+* [Node](https://github.com/FIPost/FIPost/wiki/Node)
 
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
