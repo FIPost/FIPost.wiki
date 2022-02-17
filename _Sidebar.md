@@ -30,16 +30,16 @@
 * [Node](https://github.com/FIPost/FIPost/wiki/Node)
 
 ### Infrastructure
-* [Introduction](https://github.com/FIPost/docs/wiki/Infra-Introduction)
-* [Fontys Virtual Machine](https://github.com/FIPost/docs/wiki/Fontys-Virtual-Machine)
-* [Setting up Microk8s](https://github.com/FIPost/docs/wiki/Setting-up-Microk8s)
-* [Firewall Ubuntu](https://github.com/FIPost/docs/wiki/Firewall-Ubuntu)
-* [PfSense Firewall](https://github.com/FIPost/docs/wiki/Firewall-PfSense)
-* [Hosting](https://github.com/FIPost/docs/wiki/Hosting)
-* [Use Domain on Linux](https://github.com/FIPost/docs/wiki/Use-domain-on-Linux)
+* [Introduction](https://github.com/FIPost/FIPost/wiki/Infra-Introduction)
+* [Fontys Virtual Machine](https://github.com/FIPost/FIPost/wiki/Fontys-Virtual-Machine)
+* [Setting up Microk8s](https://github.com/FIPost/FIPost/wiki/Setting-up-Microk8s)
+* [Firewall Ubuntu](https://github.com/FIPost/FIPost/wiki/Firewall-Ubuntu)
+* [PfSense Firewall](https://github.com/FIPost/FIPost/wiki/Firewall-PfSense)
+* [Hosting](https://github.com/FIPost/FIPost/wiki/Hosting)
+* [Use Domain on Linux](https://github.com/FIPost/FIPost/wiki/Use-domain-on-Linux)
 * [Archiving Previous Deployments](https://github.com/FIPost/docs/wiki/Archiving-Deployments)
 
 ### How To
-* [Create a new .NET microservice](https://github.com/FIPost/docs/wiki/Creating-dotnet-microservice)
-* [Run Kubernetes Locally](https://github.com/FIPost/docs/wiki/Kubernetes-Locally)
-* [Test Performance](https://github.com/FIPost/docs/wiki/Integration-Performance)
+* [Create a new .NET microservice](https://github.com/FIPost/FIPost/wiki/Creating-dotnet-microservice)
+* [Run Kubernetes Locally](https://github.com/FIPost/FIPost/wiki/Kubernetes-Locally)
+* [Test Performance](https://github.com/FIPost/FIPost/wiki/Integration-Performance)
