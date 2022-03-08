@@ -4,23 +4,23 @@
 4. [Authentication](#Authentication)
 5. [Authorization](#Authorization)
 
-# About
+## About
 
 - [GitHub](https://github.com/ThreeMammals/Ocelot)
 - [Documentation](https://ocelot.readthedocs.io/en/latest/index.html)
 
-# Setting Up
+## Setting Up
 
 [Getting Started](https://ocelot.readthedocs.io/en/latest/introduction/gettingstarted.html)
 
-# Routes
+## Routes
 
 [Docummentation](https://ocelot.readthedocs.io/en/latest/features/routing.html)
 
-# Authentication
+## Authentication
 
 [Documentation](https://ocelot.readthedocs.io/en/latest/features/authentication.html)
 
-# Authorization
+## Authorization
 
 [Documentation](https://ocelot.readthedocs.io/en/latest/features/authorization.html)
