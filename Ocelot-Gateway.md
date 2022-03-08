@@ -1,5 +1,5 @@
 1. [About](#About)
-2. [Setting Up](#Setting Up)
+2. [Setting Up](<#Setting Up>)
 3. [Routes](#Routes)
 4. [Authentication](#Authentication)
 5. [Authorization](#Authorization)
