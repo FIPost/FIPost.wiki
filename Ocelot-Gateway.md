@@ -1,1 +1,1 @@
-![Ocelot Gateway](https://ocelot.readthedocs.io/en/latest/index.html)
+[Ocelot Gateway](https://ocelot.readthedocs.io/en/latest/index.html)
