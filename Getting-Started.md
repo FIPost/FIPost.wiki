@@ -19,7 +19,7 @@ To launch the system you need to have the following applications installed:
 git clone --recursive https://github.com/FIPost/FIPost.git
 ```
 
-### Step 2: Launch the backend
+### Step 2 (docker): Launch the backend
 
 *(This step requires visual studio and docker to be installed)*
 
