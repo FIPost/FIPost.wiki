@@ -10,24 +10,24 @@ De eerste stap is het downloaden van Heidisql https://www.heidisql.com/download.
 
 Vervolgens zul je de database gegevens in moeten vullen. In ons geval is de username “sa”, de password “Your_password123”, de connectiepoort 1002 en de database type MSSQL. Ingevuld komt het er als volgt uit te zien:
 
-![](https://github.com/FIPost/FIPost/blob/S622VJ/Feature/images/resources/pics/HeidiConnection.png)
+![](https://github.com/FIPost/FIPost/blob/development/resources/pics/HeidiConnection.png)
 
 In de appsettings.development.json file van de locatieservice staan de connectie variabelen waaronder de username, password en connection port van de database. 
 
-![](https://github.com/FIPost/FIPost/blob/S622VJ/Feature/images/resources/pics/Appsettings.png)
+![](https://github.com/FIPost/FIPost/blob/development/resources/pics/Appsettings.png)
  
 Voordat de connectie kan plaatsvinden moet je de docker container runnen.
 
 ## UI
 
-![](https://github.com/FIPost/FIPost/blob/S622VJ/Feature/images/resources/pics/HeidiUI.png)
+![](https://github.com/FIPost/FIPost/blob/development/resources/pics/HeidiUI.png)
 
 ## Exporteren
 
 Rechtermuisklik op de database dat geëxporteerd moet worden en linker muisklik op export database as SQL:
 
-![](https://github.com/FIPost/FIPost/blob/S622VJ/Feature/images/resources/pics/HeidiExport.png)
+![](https://github.com/FIPost/FIPost/blob/development/resources/pics/HeidiExport.png)
 
 Vervolgens krijg je een venster waar je de files moet selecteren en de export instellingen moet configureren. Database moet op “create”, Table op “create”, Data op “insert” en filename naar eigen voorkeur met map selectie. Klik op export en je sql bestand is klaar.
 
-![](https://github.com/FIPost/FIPost/blob/S622VJ/Feature/images/resources/pics/HeidiExportForm.png)
+![](https://github.com/FIPost/FIPost/blob/development/resources/pics/HeidiExportForm.png)
