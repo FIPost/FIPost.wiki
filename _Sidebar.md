@@ -15,13 +15,6 @@
 * [Databases & Migration](https://github.com/FIPost/FIPost/wiki/Databases-&-Migration)
 * [Role Permissions](https://github.com/FIPost/FIPost/wiki/Role-Permissions)
 * [Argumentation Use of Technology](https://github.com/FIPost/FIPost/wiki/Argumentation-Use-of-Technology)
-  * [Frontend](https://github.com/FIPost/FIPost/wiki/Argumentation-Front-End)
-  * [Backend](https://github.com/FIPost/FIPost/wiki/Argumentation-Backend)
-  * [Database](https://github.com/FIPost/FIPost/wiki/Argumentation-Databases)
-  * [Server-less](https://github.com/FIPost/FIPost/wiki/Argumentation-Server-less)
-  * [Continuous Integration](https://github.com/FIPost/FIPost/wiki/Argumentation-CI)
-  * [Containerisation](https://github.com/FIPost/FIPost/wiki/Argumentation-Containerisation)
-  * [Code Quality](https://github.com/FIPost/FIPost/wiki/Argumentation-Code-Quality)
 * [Risk Analysis](https://github.com/FIPost/FIPost/wiki/Project-Risk-Analysis)
 * [Use Case](https://github.com/FIPost/FIPost/wiki/Use-Case)
 
