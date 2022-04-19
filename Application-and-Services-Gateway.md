@@ -1,0 +1,1 @@
+[About API Gateways](https://github.com/FIPost/FIPost/wiki/Gateway-Pattern)
