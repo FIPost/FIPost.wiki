@@ -20,7 +20,6 @@
   * [Location Service](https://github.com/FIPost/FIPost/wiki/Location-Service)
   * [Mail Service](https://github.com/FIPost/FIPost/wiki/Mail-Service)
 * [Databases & Migration](https://github.com/FIPost/FIPost/wiki/Databases-&-Migration)
-* [Role Permissions](https://github.com/FIPost/FIPost/wiki/Role-Permissions)
 * [Argumentation Use of Technology](https://github.com/FIPost/FIPost/wiki/Argumentation-Use-of-Technology)
 * [Risk Analysis](https://github.com/FIPost/FIPost/wiki/Project-Risk-Analysis)
 * [Use Case](https://github.com/FIPost/FIPost/wiki/Use-Case)
