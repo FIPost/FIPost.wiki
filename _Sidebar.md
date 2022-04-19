@@ -25,9 +25,11 @@
 * [Risk Analysis](https://github.com/FIPost/FIPost/wiki/Project-Risk-Analysis)
 * [Use Case](https://github.com/FIPost/FIPost/wiki/Use-Case)
 
-### GitHub Actions CI/CD
-* [.NET](https://github.com/FIPost/FIPost/wiki/.NET)
-* [Node](https://github.com/FIPost/FIPost/wiki/Node)
+### DevOps
+* GitHub Actions
+    * [.NET](https://github.com/FIPost/FIPost/wiki/.NET)
+    * [Node](https://github.com/FIPost/FIPost/wiki/Node)
+* [Database Export/Import](https://github.com/FIPost/FIPost/wiki/Exporting-Database-With-HeidiSQL)
 
 ### Infrastructure
 * [Introduction](https://github.com/FIPost/FIPost/wiki/Infra-Introduction)
