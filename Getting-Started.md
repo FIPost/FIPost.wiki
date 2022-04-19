@@ -40,9 +40,13 @@ VUE_APP_URL=http://localhost:8080
 - Run the command `npm install`, to install the dependencies.
 - Run the command `npm run serve`, to launch the application
 
-[
-    ### Step 3 (docker): Launch the frontend
-    *(This step requires Node.js and docker to be installed)*
-    - Open the folder `FIPost'
-    - Run the file 'frontend-up.bat'
-]: #
+### Step 3 (docker): Launch the frontend
+
+*(This step requires Node.js and docker to be installed)*
+
+- Open the folder `FIPost/UI'
+- Run the command `docker build -t ipost_ui .` to build an image
+- Run the following command to launch a container:
+```sh
+docker run -d -p 8080:8080 --network fipost_ipost-network ipost_ui
+```
