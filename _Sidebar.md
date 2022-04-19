@@ -2,7 +2,7 @@
 
 ### Fontys Internal Post
 * [Home](https://github.com/FIPost/FIPost/wiki/Home)
-* [Account & Organisations](https://github.com/FIPost/docs/wiki/accounts)
+* [Account & Organisations](https://github.com/FIPost/FIPost/wiki/accounts)
 * [Stakeholders](https://github.com/FIPost/FIPost/wiki/Stakeholders)
 * [Getting Started](https://github.com/FIPost/FIPost/wiki/Getting-Started)
 
