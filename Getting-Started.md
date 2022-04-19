@@ -4,6 +4,7 @@ To launch the system you need to have the following applications installed:
 
 - Visual Studio (version 2019)
 - Node (version 14 or 15)[^1]
+- Git
 - Docker
 
 [^1]: Version 16 and higher is not yet supported, [fipost/issues/#28](https://github.com/FIPost/FIPost/issues/28)
@@ -12,7 +13,8 @@ To launch the system you need to have the following applications installed:
 
 ### Step 1: Clone the repository
 
-- Clone all of our repositories and place them in a directory called `FIPost`.
+- Open a directory in a terminal.
+- Use the following command to clone all repositories in that directory
 ```sh
 git clone --recursive https://github.com/FIPost/FIPost.git
 ```
