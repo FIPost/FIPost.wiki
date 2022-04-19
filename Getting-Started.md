@@ -2,8 +2,9 @@
 
 To launch the system you need to have the following applications installed:
 
-- Docker
+- Visual Studio (version 2019)
 - Node (version 14 or 15)[^1]
+- Docker
 
 [^1]: Version 16 and higher is not yet supported, [fipost/issues/#28](https://github.com/FIPost/FIPost/issues/28)
 
@@ -18,9 +19,11 @@ git clone --recursive https://github.com/FIPost/FIPost.git
 
 ### Step 2: Launch the backend
 
+*(This step requires visual studio and docker to be installed)*
+
 - Run the `backend-up.bat' in the FIPost folder to launch the local docker environment.
 
-### Step 3: Launch the frontend
+### Step 3 (local): Launch the frontend 
 
 *(This step requires Node.js to be installed)*
 
@@ -35,4 +38,9 @@ VUE_APP_URL=http://localhost:8080
 - Run the command `npm install`, to install the dependencies.
 - Run the command `npm run serve`, to launch the application
 
-
+[
+    ### Step 3 (docker): Launch the frontend
+    *(This step requires Node.js and docker to be installed)*
+    - Open the folder `FIPost'
+    - Run the file 'frontend-up.bat'
+]: #
