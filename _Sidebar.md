@@ -15,7 +15,7 @@
 
 ### Technical Documentation
 * [Software Architecture](https://github.com/FIPost/FIPost/wiki/Application-Architecture)
-  * [API Gateway](https://github.com/FIPost/FIPost/wiki/API-Gateway)
+  * [API Gateway](https://github.com/FIPost/FIPost/wiki/Ocelot-Gateway)
   * [Package Service](https://github.com/FIPost/FIPost/wiki/Package-Service)
   * [Location Service](https://github.com/FIPost/FIPost/wiki/Location-Service)
   * [Mail Service](https://github.com/FIPost/FIPost/wiki/Mail-Service)
